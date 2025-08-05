@@ -1,0 +1,115 @@
+{
+  "orders": [
+    {
+      "id": "ORD-2024-001",
+      "userId": "client-demo-001",
+      "customerInfo": {
+        "name": "María José Delgado",
+        "email": "maria.delgado@email.com",
+        "phone": "+51 987 654 321",
+        "document": "12345678"
+      },
+      "items": [
+        {
+          "id": "item-1",
+          "type": "product",
+          "productId": "1",
+          "name": "Programa Detox 21 Días - Raquel Navarro",
+          "price": 149.90,
+          "quantity": 1,
+          "image": "/images/products/detox-21-main.jpg"
+        }
+      ],
+      "subtotal": 149.90,
+      "tax": 26.98,
+      "shipping": 15.00,
+      "discount": 0,
+      "total": 191.88,
+      "status": "completed",
+      "paymentMethod": "visa",
+      "paymentStatus": "paid",
+      "deliveryAddress": {
+        "street": "Av. Javier Prado 123",
+        "district": "San Isidro",
+        "city": "Lima",
+        "department": "Lima",
+        "zipCode": "15046",
+        "country": "Perú"
+      },
+      "timeline": [
+        {
+          "status": "pending",
+          "date": "2024-07-15T10:00:00Z",
+          "description": "Pedido recibido"
+        },
+        {
+          "status": "confirmed",
+          "date": "2024-07-15T10:30:00Z",
+          "description": "Pago confirmado"
+        },
+        {
+          "status": "processing",
+          "date": "2024-07-15T14:00:00Z",
+          "description": "Preparando materiales digitales"
+        },
+        {
+          "status": "shipped",
+          "date": "2024-07-15T16:00:00Z",
+          "description": "Contenido digital enviado por email"
+        },
+        {
+          "status": "completed",
+          "date": "2024-07-15T16:15:00Z",
+          "description": "Pedido completado exitosamente"
+        }
+      ],
+      "createdAt": "2024-07-15T10:00:00Z",
+      "updatedAt": "2024-07-15T16:15:00Z"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "BOOK-2024-001",
+      "userId": "client-demo-001",
+      "serviceId": "1",
+      "serviceName": "Consulta Nutricional Personalizada - Raquel Navarro",
+      "customerInfo": {
+        "name": "Carlos Mendoza",
+        "email": "carlos.mendoza@email.com",
+        "phone": "+51 999 888 777",
+        "age": 28,
+        "weight": 75,
+        "height": 180,
+        "activity_level": "high",
+        "goals": ["Mejorar rendimiento deportivo", "Optimizar recuperación"]
+      },
+      "appointmentDate": "2024-08-10T10:00:00Z",
+      "duration": 90,
+      "price": 180.00,
+      "status": "confirmed",
+      "paymentStatus": "paid",
+      "meetingType": "online",
+      "meetingLink": "https://zoom.us/j/1234567890",
+      "notes": "Cliente es futbolista profesional, necesita plan nutricional para temporada de competencia",
+      "preparations": [
+        "Exámenes de laboratorio recientes",
+        "Registro alimentario de 3 días",
+        "Lista de suplementos actuales"
+      ],
+      "timeline": [
+        {
+          "status": "pending",
+          "date": "2024-08-05T14:00:00Z",
+          "description": "Cita solicitada"
+        },
+        {
+          "status": "confirmed",
+          "date": "2024-08-05T14:30:00Z",
+          "description": "Cita confirmada y pago recibido"
+        }
+      ],
+      "createdAt": "2024-08-05T14:00:00Z",
+      "updatedAt": "2024-08-05T14:30:00Z"
+    }
+  ]
+}

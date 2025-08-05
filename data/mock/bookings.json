@@ -1,0 +1,184 @@
+{
+  "bookings": [
+    {
+      "id": "BOOK-2024-001",
+      "userId": "client-demo-001",
+      "serviceId": "1",
+      "serviceName": "Consulta Nutricional Personalizada - Raquel Navarro",
+      "customerInfo": {
+        "name": "Carlos Mendoza",
+        "email": "carlos.mendoza@email.com",
+        "phone": "+51 999 888 777",
+        "age": 28,
+        "weight": 75,
+        "height": 180,
+        "activity_level": "high",
+        "goals": ["Mejorar rendimiento deportivo", "Optimizar recuperación"],
+        "medical_conditions": [],
+        "allergies": ["Mariscos"],
+        "current_medications": []
+      },
+      "appointmentDate": "2024-08-10T10:00:00Z",
+      "duration": 90,
+      "price": 180.00,
+      "status": "confirmed",
+      "paymentStatus": "paid",
+      "paymentMethod": "visa",
+      "meetingType": "online",
+      "meetingLink": "https://zoom.us/j/1234567890",
+      "meetingPassword": "nutmis123",
+      "notes": "Cliente es futbolista profesional, necesita plan nutricional para temporada de competencia. Entrena 6 días a la semana.",
+      "preparations": [
+        "Exámenes de laboratorio recientes (hemograma, perfil lipídico)",
+        "Registro alimentario de 3 días",
+        "Lista de suplementos actuales",
+        "Horarios de entrenamiento"
+      ],
+      "consultationNotes": "",
+      "followUpDate": "2024-08-17T10:00:00Z",
+      "remindersSent": [
+        {
+          "type": "email",
+          "sentAt": "2024-08-08T10:00:00Z",
+          "message": "Recordatorio de cita en 2 días"
+        }
+      ],
+      "timeline": [
+        {
+          "status": "pending",
+          "date": "2024-08-05T14:00:00Z",
+          "description": "Cita solicitada"
+        },
+        {
+          "status": "confirmed",
+          "date": "2024-08-05T14:30:00Z",
+          "description": "Cita confirmada y pago recibido"
+        }
+      ],
+      "createdAt": "2024-08-05T14:00:00Z",
+      "updatedAt": "2024-08-05T14:30:00Z"
+    },
+    {
+      "id": "BOOK-2024-002",
+      "userId": "client-demo-002",
+      "serviceId": "5",
+      "serviceName": "Asesoría Nutricional Familiar",
+      "customerInfo": {
+        "name": "Ana Lucia Vargas",
+        "email": "ana.vargas@email.com",
+        "phone": "+51 998 777 666",
+        "familyMembers": [
+          {
+            "name": "Ana Lucia Vargas",
+            "age": 42,
+            "role": "madre",
+            "weight": 68,
+            "height": 165,
+            "goals": ["Bajar de peso", "Mejorar energía"]
+          },
+          {
+            "name": "Roberto Vargas",
+            "age": 45,
+            "role": "padre",
+            "weight": 85,
+            "height": 175,
+            "goals": ["Control de colesterol", "Vida más saludable"]
+          },
+          {
+            "name": "Sofia Vargas",
+            "age": 16,
+            "role": "hija",
+            "weight": 55,
+            "height": 160,
+            "goals": ["Alimentación balanceada", "Mejor rendimiento escolar"]
+          },
+          {
+            "name": "Diego Vargas",
+            "age": 12,
+            "role": "hijo",
+            "weight": 40,
+            "height": 145,
+            "goals": ["Crecer saludablemente", "Más verduras en la dieta"]
+          }
+        ]
+      },
+      "appointmentDate": "2024-08-12T16:00:00Z",
+      "duration": 150,
+      "price": 320.00,
+      "status": "confirmed",
+      "paymentStatus": "paid",
+      "paymentMethod": "mastercard",
+      "meetingType": "online",
+      "meetingLink": "https://zoom.us/j/0987654321",
+      "notes": "Familia completa busca cambiar hábitos alimentarios. Los niños son selectivos con verduras.",
+      "preparations": [
+        "Lista de alimentos que consume cada miembro",
+        "Horarios familiares de comidas",
+        "Presupuesto familiar para alimentación",
+        "Alergias o intolerancias de cada miembro"
+      ],
+      "timeline": [
+        {
+          "status": "pending",
+          "date": "2024-08-07T11:00:00Z",
+          "description": "Cita familiar solicitada"
+        },
+        {
+          "status": "confirmed",
+          "date": "2024-08-07T15:00:00Z",
+          "description": "Cita confirmada para toda la familia"
+        }
+      ],
+      "createdAt": "2024-08-07T11:00:00Z",
+      "updatedAt": "2024-08-07T15:00:00Z"
+    },
+    {
+      "id": "BOOK-2024-003",
+      "userId": "client-demo-003",
+      "serviceId": "6",
+      "serviceName": "Consulta Express Online - 30 minutos",
+      "customerInfo": {
+        "name": "José Luis Paredes",
+        "email": "jose.paredes@email.com",
+        "phone": "+51 987 123 456",
+        "age": 29,
+        "weight": 78,
+        "height": 175,
+        "goals": ["Ajustar plan actual", "Dudas sobre suplementos"]
+      },
+      "appointmentDate": "2024-08-08T18:00:00Z",
+      "duration": 30,
+      "price": 85.00,
+      "status": "completed",
+      "paymentStatus": "paid",
+      "paymentMethod": "yape",
+      "meetingType": "online",
+      "meetingLink": "https://zoom.us/j/5555666777",
+      "notes": "Cliente ya tiene plan nutricional, necesita ajustes menores y aclarar dudas sobre maca negra.",
+      "consultationNotes": "Se ajustó la cantidad de carbohidratos post-entreno. Se confirmó que puede continuar con maca negra 5g diarios. Próxima evaluación en 2 semanas.",
+      "preparations": [
+        "Plan nutricional actual",
+        "Dudas específicas por escrito"
+      ],
+      "timeline": [
+        {
+          "status": "pending",
+          "date": "2024-08-06T20:00:00Z",
+          "description": "Consulta express solicitada"
+        },
+        {
+          "status": "confirmed",
+          "date": "2024-08-06T20:15:00Z",
+          "description": "Pago recibido, cita confirmada"
+        },
+        {
+          "status": "completed",
+          "date": "2024-08-08T18:30:00Z",
+          "description": "Consulta completada exitosamente"
+        }
+      ],
+      "createdAt": "2024-08-06T20:00:00Z",
+      "updatedAt": "2024-08-08T18:30:00Z"
+    }
+  ]
+}

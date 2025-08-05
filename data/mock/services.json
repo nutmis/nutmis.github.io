@@ -1,0 +1,288 @@
+{
+  "services": [
+    {
+      "id": "1",
+      "name": "Consulta Nutricional Personalizada - Raquel Navarro",
+      "description": "Consulta individual con la Lic. Raquel Navarro, nutricionista especializada en alimentación peruana. Incluye evaluación nutricional completa, plan alimentario personalizado con ingredientes locales y seguimiento por 30 días.",
+      "shortDescription": "Consulta personalizada con plan alimentario adaptado a ingredientes peruanos",
+      "price": 180.00,
+      "duration": 90,
+      "category": {
+        "id": "consultas",
+        "name": "Consultas Nutricionales",
+        "slug": "consultas",
+        "description": "Consultas personalizadas con Raquel Navarro",
+        "icon": "person-check"
+      },
+      "features": [
+        "Evaluación nutricional completa",
+        "Análisis de composición corporal",
+        "Plan alimentario personalizado",
+        "Recetas con ingredientes peruanos",
+        "Seguimiento por WhatsApp 30 días",
+        "Ajustes del plan según evolución"
+      ],
+      "includes": [
+        "Consulta de 90 minutos",
+        "Plan nutricional impreso",
+        "Lista de compras personalizada",
+        "Acceso a recetario digital",
+        "2 consultas de seguimiento"
+      ],
+      "requirements": [
+        "Exámenes de laboratorio recientes",
+        "Historia clínica completa",
+        "Registro alimentario de 3 días"
+      ],
+      "image": "/images/services/consulta-personalizada.jpg",
+      "isOnline": true,
+      "maxClients": 8,
+      "rating": 4.9,
+      "reviewsCount": 234,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-08-01T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "name": "Programa Intensivo Pérdida de Peso Saludable",
+      "description": "Programa de 3 meses diseñado por Raquel Navarro para pérdida de peso sostenible. Combina alimentación balanceada con superalimentos peruanos, ejercicio moderado y apoyo psicológico.",
+      "shortDescription": "Programa de 3 meses para pérdida de peso con superalimentos peruanos",
+      "price": 450.00,
+      "duration": 180,
+      "category": {
+        "id": "programas",
+        "name": "Programas Especializados",
+        "slug": "programas",
+        "description": "Programas integrales de transformación nutricional",
+        "icon": "award"
+      },
+      "features": [
+        "12 semanas de acompañamiento",
+        "Plan alimentario semanal",
+        "Rutina de ejercicios adaptada",
+        "Seguimiento diario",
+        "Comunidad de apoyo",
+        "Certificado al completar el programa"
+      ],
+      "includes": [
+        "6 consultas presenciales/virtuales",
+        "Plan nutricional quincenal",
+        "Acceso a app móvil",
+        "Kit de medición corporal",
+        "Recetario digital premium"
+      ],
+      "requirements": [
+        "Compromiso de 3 meses",
+        "Evaluación médica previa",
+        "Disponibilidad para seguimiento"
+      ],
+      "image": "/images/services/programa-perdida-peso.jpg",
+      "isOnline": true,
+      "maxClients": 12,
+      "rating": 4.8,
+      "reviewsCount": 156,
+      "createdAt": "2024-01-15T00:00:00Z",
+      "updatedAt": "2024-07-30T00:00:00Z"
+    },
+    {
+      "id": "3",
+      "name": "Consultoría Nutricional para Deportistas",
+      "description": "Servicio especializado para atletas y deportistas peruanos. Raquel Navarro diseña planes nutricionales para optimizar rendimiento deportivo usando alimentos de alto valor biológico disponibles en Perú.",
+      "shortDescription": "Nutrición deportiva especializada con alimentos peruanos de alto rendimiento",
+      "price": 250.00,
+      "duration": 120,
+      "category": {
+        "id": "deportiva",
+        "name": "Nutrición Deportiva",
+        "slug": "deportiva",
+        "description": "Nutrición especializada para rendimiento deportivo",
+        "icon": "activity"
+      },
+      "features": [
+        "Evaluación de rendimiento actual",
+        "Plan nutricional pre/post entreno",
+        "Suplementación con productos peruanos",
+        "Hidratación personalizada",
+        "Seguimiento de indicadores",
+        "Ajustes según competencias"
+      ],
+      "includes": [
+        "Consulta de evaluación 120 min",
+        "Plan nutricional deportivo",
+        "Cronograma de suplementación",
+        "Seguimiento por 60 días",
+        "Acceso a grupo privado deportistas"
+      ],
+      "requirements": [
+        "Rutina de entrenamiento definida",
+        "Objetivos deportivos claros",
+        "Exámenes médicos deportivos"
+      ],
+      "image": "/images/services/nutricion-deportiva.jpg",
+      "isOnline": true,
+      "maxClients": 6,
+      "rating": 4.9,
+      "reviewsCount": 78,
+      "createdAt": "2024-02-01T00:00:00Z",
+      "updatedAt": "2024-08-02T00:00:00Z"
+    },
+    {
+      "id": "4",
+      "name": "Taller Grupal: Alimentación Consciente Peruana",
+      "description": "Taller grupal presencial de 4 horas dirigido por Raquel Navarro. Aprende sobre alimentación consciente, mindful eating y cómo aplicar estos principios con ingredientes tradicionales peruanos.",
+      "shortDescription": "Taller grupal sobre alimentación consciente con enfoque peruano",
+      "price": 120.00,
+      "duration": 240,
+      "category": {
+        "id": "talleres",
+        "name": "Talleres Grupales",
+        "slug": "talleres",
+        "description": "Talleres educativos grupales",
+        "icon": "people"
+      },
+      "features": [
+        "4 horas de contenido práctico",
+        "Degustación de alimentos peruanos",
+        "Técnicas de mindful eating",
+        "Material educativo incluido",
+        "Certificado de participación",
+        "Networking con otros participantes"
+      ],
+      "includes": [
+        "Manual de alimentación consciente",
+        "Kit de degustación",
+        "Recetario básico",
+        "Seguimiento grupal 15 días"
+      ],
+      "requirements": [
+        "Sin alergias alimentarias severas",
+        "Compromiso de participación activa"
+      ],
+      "image": "/images/services/taller-alimentacion-consciente.jpg",
+      "isOnline": false,
+      "maxClients": 20,
+      "rating": 4.7,
+      "reviewsCount": 145,
+      "createdAt": "2024-03-01T00:00:00Z",
+      "updatedAt": "2024-07-28T00:00:00Z"
+    },
+    {
+      "id": "5",
+      "name": "Asesoría Nutricional Familiar",
+      "description": "Servicio diseñado para familias peruanas que buscan mejorar sus hábitos alimentarios. Raquel Navarro trabaja con toda la familia para crear un plan nutricional que se adapte a todos los miembros.",
+      "shortDescription": "Asesoría nutricional para toda la familia con enfoque peruano",
+      "price": 320.00,
+      "duration": 150,
+      "category": {
+        "id": "familiar",
+        "name": "Nutrición Familiar",
+        "slug": "familiar",
+        "description": "Servicios nutricionales para toda la familia",
+        "icon": "house-heart"
+      },
+      "features": [
+        "Evaluación nutricional familiar",
+        "Plan alimentario para todos",
+        "Recetas familiares saludables",
+        "Educación nutricional para niños",
+        "Seguimiento mensual",
+        "Apoyo en cambio de hábitos"
+      ],
+      "includes": [
+        "Consulta familiar 150 min",
+        "Plan nutricional para c/miembro",
+        "Recetario familiar peruano",
+        "Seguimiento por 90 días",
+        "Material educativo para niños"
+      ],
+      "requirements": [
+        "Participación de todos los miembros",
+        "Historia médica familiar",
+        "Compromiso de cambio gradual"
+      ],
+      "image": "/images/services/asesoria-familiar.jpg",
+      "isOnline": true,
+      "maxClients": 5,
+      "rating": 4.8,
+      "reviewsCount": 89,
+      "createdAt": "2024-04-01T00:00:00Z",
+      "updatedAt": "2024-07-26T00:00:00Z"
+    },
+    {
+      "id": "6",
+      "name": "Consulta Express Online - 30 minutos",
+      "description": "Consulta rápida online con Raquel Navarro para resolver dudas específicas, ajustar planes existentes o recibir orientación puntual sobre alimentación saludable con productos peruanos.",
+      "shortDescription": "Consulta rápida online de 30 minutos para dudas específicas",
+      "price": 85.00,
+      "duration": 30,
+      "category": {
+        "id": "consultas",
+        "name": "Consultas Nutricionales",
+        "slug": "consultas",
+        "description": "Consultas personalizadas con Raquel Navarro",
+        "icon": "clock"
+      },
+      "features": [
+        "Consulta de 30 minutos",
+        "Resolución de dudas específicas",
+        "Ajustes a planes existentes",
+        "Recomendaciones puntuales",
+        "Grabación de la sesión",
+        "Resumen por escrito"
+      ],
+      "includes": [
+        "Videollamada de 30 min",
+        "Resumen escrito de recomendaciones",
+        "Lista de acciones a seguir"
+      ],
+      "requirements": [
+        "Consulta previa con Raquel o plan activo",
+        "Dudas específicas definidas"
+      ],
+      "image": "/images/services/consulta-express.jpg",
+      "isOnline": true,
+      "maxClients": 15,
+      "rating": 4.6,
+      "reviewsCount": 267,
+      "createdAt": "2024-05-01T00:00:00Z",
+      "updatedAt": "2024-08-03T00:00:00Z"
+    }
+  ],
+  "serviceCategories": [
+    {
+      "id": "consultas",
+      "name": "Consultas Nutricionales",
+      "slug": "consultas",
+      "description": "Consultas personalizadas individuales con Raquel Navarro",
+      "icon": "person-check"
+    },
+    {
+      "id": "programas",
+      "name": "Programas Especializados",
+      "slug": "programas",
+      "description": "Programas integrales de transformación nutricional a largo plazo",
+      "icon": "award"
+    },
+    {
+      "id": "deportiva",
+      "name": "Nutrición Deportiva",
+      "slug": "deportiva",
+      "description": "Servicios especializados para atletas y deportistas",
+      "icon": "activity"
+    },
+    {
+      "id": "talleres",
+      "name": "Talleres Grupales",
+      "slug": "talleres",
+      "description": "Talleres educativos grupales presenciales y online",
+      "icon": "people"
+    },
+    {
+      "id": "familiar",
+      "name": "Nutrición Familiar",
+      "slug": "familiar",
+      "description": "Servicios nutricionales diseñados para toda la familia",
+      "icon": "house-heart"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "mealTypes": [
+    {
+      "id": "desayunos",
+      "name": "Desayunos Peruanos Saludables",
+      "description": "Desayunos nutritivos con ingredientes peruanos para empezar el día con energía",
+      "image": "/images/meal-types/desayunos.jpg",
+      "recommendations": [
+        "Quinoa con frutas y miel de abeja",
+        "Batido de lucuma con leche de quinoa",
+        "Pan integral con palta y tomate",
+        "Avena con kiwicha y frutos secos",
+        "Jugo de camu camu con naranja",
+        "Tortilla de verduras con hierbas andinas"
+      ],
+      "nutritionalFocus": ["Proteína de calidad", "Fibra", "Antioxidantes", "Energía sostenida"],
+      "caloricRange": "300-500 kcal"
+    },
+    {
+      "id": "almuerzos",
+      "name": "Almuerzos Balanceados",
+      "description": "Comidas principales equilibradas con el sabor tradicional peruano",
+      "image": "/images/meal-types/almuerzos.jpg",
+      "recommendations": [
+        "Quinoa con pollo y verduras",
+        "Pescado a la plancha con camote asado",
+        "Estofado de tarwi con verduras",
+        "Arroz integral con frijoles y ensalada",
+        "Sopa de kiwicha con pollo",
+        "Causa light de atún con palta"
+      ],
+      "nutritionalFocus": ["Proteína completa", "Carbohidratos complejos", "Vegetales", "Grasas saludables"],
+      "caloricRange": "400-600 kcal"
+    },
+    {
+      "id": "cenas",
+      "name": "Cenas Ligeras",
+      "description": "Cenas nutritivas y ligeras para una buena digestión nocturna",
+      "image": "/images/meal-types/cenas.jpg",
+      "recommendations": [
+        "Sopa de verduras con quinoa",
+        "Ensalada de pallares con atún",
+        "Tortilla de verduras con ensalada",
+        "Crema de zapallo con semillas",
+        "Pescado al vapor con verduras",
+        "Quinoa con verduras salteadas"
+      ],
+      "nutritionalFocus": ["Digestión fácil", "Bajo en grasas", "Rico en fibra", "Hidratación"],
+      "caloricRange": "250-400 kcal"
+    },
+    {
+      "id": "snacks",
+      "name": "Snacks Saludables",
+      "description": "Bocadillos nutritivos con superalimentos peruanos",
+      "image": "/images/meal-types/snacks.jpg",
+      "recommendations": [
+        "Mix de frutos secos con maca",
+        "Bolitas de quinoa con cacao",
+        "Chips de camote al horno",
+        "Batido de aguaje",
+        "Barras caseras de kiwicha",
+        "Fruta con mantequilla de sacha inchi"
+      ],
+      "nutritionalFocus": ["Saciedad", "Energía rápida", "Antioxidantes", "Portabilidad"],
+      "caloricRange": "100-200 kcal"
+    },
+    {
+      "id": "bebidas",
+      "name": "Bebidas Nutritivas",
+      "description": "Bebidas naturales peruanas con beneficios para la salud",
+      "image": "/images/meal-types/bebidas.jpg",
+      "recommendations": [
+        "Chicha morada sin azúcar",
+        "Agua de cebada con limón",
+        "Té de muña digestivo",
+        "Jugo verde con espinaca y lúcuma",
+        "Refresco de maracuyá natural",
+        "Té de hercampuri depurativo"
+      ],
+      "nutritionalFocus": ["Hidratación", "Antioxidantes", "Digestión", "Detox natural"],
+      "caloricRange": "20-150 kcal"
+    },
+    {
+      "id": "postres",
+      "name": "Postres Saludables",
+      "description": "Postres peruanos adaptados sin azúcar refinada",
+      "image": "/images/meal-types/postres.jpg",
+      "recommendations": [
+        "Mazamorra morada con stevia",
+        "Helado de lúcuma sin azúcar",
+        "Mousse de cacao con aguaje",
+        "Arroz con leche de quinoa",
+        "Flan de zapallo con miel",
+        "Brownies de kiwicha y cacao"
+      ],
+      "nutritionalFocus": ["Sin azúcar refinada", "Fibra", "Antioxidantes", "Satisfacción"],
+      "caloricRange": "120-250 kcal"
+    }
+  ],
+  "cuisineRegions": [
+    {
+      "id": "costa",
+      "name": "Cocina Costeña",
+      "description": "Gastronomía de la costa peruana rica en pescados y mariscos",
+      "characteristics": ["Pescados frescos", "Mariscos", "Ají amarillo", "Limón", "Camote", "Yuca"],
+      "signature_dishes": ["Ceviche", "Tiradito", "Arroz con mariscos", "Causa limeña", "Anticuchos"],
+      "healthy_adaptations": [
+        "Ceviche bajo en sal",
+        "Tiradito con quinoa",
+        "Causa de quinoa con atún",
+        "Arroz integral con mariscos"
+      ]
+    },
+    {
+      "id": "sierra",
+      "name": "Cocina Andina",
+      "description": "Gastronomía de los Andes con tubérculos y granos ancestrales",
+      "characteristics": ["Papa nativa", "Quinoa", "Tarwi", "Oca", "Ulluco", "Hierbas andinas"],
+      "signature_dishes": ["Pachamanca", "Quinoa chaufa", "Sopa de quinoa", "Estofado de tarwi"],
+      "healthy_adaptations": [
+        "Pachamanca light",
+        "Quinoa con verduras",
+        "Sopa nutritiva de granos andinos",
+        "Guisos bajos en grasa"
+      ]
+    },
+    {
+      "id": "selva",
+      "name": "Cocina Amazónica",
+      "description": "Gastronomía de la selva con frutos exóticos y pescados de río",
+      "characteristics": ["Pescados de río", "Frutas exóticas", "Yuca", "Plátano", "Cacao", "Sacha inchi"],
+      "signature_dishes": ["Tacacho", "Juanes", "Inchicapi", "Patarashca"],
+      "healthy_adaptations": [
+        "Tacacho integral",
+        "Juanes de quinoa",
+        "Sopas nutritivas de pescado",
+        "Ensaladas amazónicas"
+      ]
+    }
+  ],
+  "specialDiets": [
+    {
+      "id": "vegetariana",
+      "name": "Vegetariana Peruana",
+      "description": "Dieta vegetariana adaptada con ingredientes peruanos",
+      "keyIngredients": ["Quinoa", "Tarwi", "Kiwicha", "Pallares", "Frijoles", "Verduras andinas"],
+      "proteinSources": ["Quinoa", "Tarwi", "Kiwicha", "Legumbres", "Frutos secos"],
+      "sampleMeals": [
+        "Quinoa con verduras saltadas",
+        "Tarwi guisado con arroz integral",
+        "Sopa de kiwicha con verduras"
+      ]
+    },
+    {
+      "id": "sin-gluten",
+      "name": "Sin Gluten Peruana",
+      "description": "Alimentación libre de gluten con granos andinos",
+      "keyIngredients": ["Quinoa", "Kiwicha", "Cañihua", "Papa", "Camote", "Yuca"],
+      "substitutions": [
+        "Harina de quinoa por harina de trigo",
+        "Pan de camote",
+        "Fideos de quinoa"
+      ],
+      "sampleMeals": [
+        "Causa de quinoa",
+        "Pan de camote con palta",
+        "Pasta de quinoa con verduras"
+      ]
+    },
+    {
+      "id": "diabetica",
+      "name": "Para Diabéticos",
+      "description": "Alimentación para diabéticos con ingredientes de bajo IG",
+      "keyIngredients": ["Quinoa", "Yacón", "Verduras", "Pescados", "Legumbres"],
+      "benefits": ["Bajo índice glucémico", "Rico en fibra", "Control de glucosa"],
+      "sampleMeals": [
+        "Quinoa con pollo y verduras",
+        "Ensalada de quinoa con atún",
+        "Sopa de verduras con legumbres"
+      ]
+    },
+    {
+      "id": "deportista",
+      "name": "Para Deportistas",
+      "description": "Alimentación deportiva con superalimentos peruanos",
+      "keyIngredients": ["Maca", "Quinoa", "Sacha inchi", "Camu camu", "Proteínas magras"],
+      "benefits": ["Energía sostenida", "Recuperación muscular", "Antioxidantes"],
+      "timing": {
+        "pre_entrenamiento": "Quinoa con frutas",
+        "post_entrenamiento": "Batido de proteína con maca",
+        "competencia": "Barras energéticas caseras"
+      }
+    }
+  ]
+}

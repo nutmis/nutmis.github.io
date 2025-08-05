@@ -1,0 +1,264 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Programa Detox 21 Días - Raquel Navarro",
+      "description": "Programa integral de desintoxicación diseñado por la nutricionista Raquel Navarro, especialmente adaptado para el metabolismo peruano. Incluye plan alimentario con ingredientes locales, recetas tradicionales saludables y seguimiento personalizado.",
+      "shortDescription": "Programa detox completo con ingredientes peruanos y seguimiento personalizado",
+      "price": 149.90,
+      "originalPrice": 199.90,
+      "category": {
+        "id": "programas",
+        "name": "Programas Nutricionales",
+        "slug": "programas",
+        "description": "Programas especializados diseñados por Raquel Navarro",
+        "image": "/images/categories/programas.jpg"
+      },
+      "subcategory": "Detox",
+      "images": [
+        "/images/products/detox-21-main.jpg",
+        "/images/products/detox-21-plan.jpg",
+        "/images/products/detox-21-recipes.jpg"
+      ],
+      "features": [
+        "21 días de plan alimentario personalizado",
+        "Ingredientes peruanos disponibles localmente",
+        "Recetas tradicionales adaptadas",
+        "Seguimiento diario vía WhatsApp",
+        "Lista de compras semanal",
+        "Acceso a comunidad privada"
+      ],
+      "nutritionalInfo": {
+        "calories": 1200,
+        "protein": 80,
+        "carbs": 120,
+        "fat": 40,
+        "fiber": 35,
+        "servingSize": "Plan diario completo"
+      },
+      "inStock": true,
+      "stockQuantity": 50,
+      "rating": 4.8,
+      "reviewsCount": 127,
+      "tags": ["detox", "pérdida de peso", "ingredientes peruanos", "seguimiento personalizado"],
+      "createdAt": "2024-01-15T00:00:00Z",
+      "updatedAt": "2024-08-01T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "name": "Guía Alimentaria Anti-Inflamatoria Peruana",
+      "description": "Guía completa con alimentos peruanos que combaten la inflamación. Desarrollada por Raquel Navarro basándose en superalimentos andinos como la quinoa, kiwicha, maca y ingredientes de la selva peruana.",
+      "shortDescription": "Alimentación anti-inflamatoria con superalimentos peruanos",
+      "price": 67.90,
+      "originalPrice": 89.90,
+      "category": {
+        "id": "guias",
+        "name": "Guías Alimentarias",
+        "slug": "guias",
+        "description": "Guías especializadas en nutrición peruana",
+        "image": "/images/categories/guias.jpg"
+      },
+      "subcategory": "Anti-inflamatoria",
+      "images": [
+        "/images/products/guia-antiinflamatoria-main.jpg",
+        "/images/products/guia-antiinflamatoria-foods.jpg"
+      ],
+      "features": [
+        "80+ alimentos peruanos anti-inflamatorios",
+        "Recetas con quinoa, kiwicha y maca",
+        "Plan de comidas de 14 días",
+        "Lista de mercados peruanos recomendados",
+        "Combinaciones alimentarias óptimas",
+        "PDF descargable de 120 páginas"
+      ],
+      "inStock": true,
+      "stockQuantity": 200,
+      "rating": 4.9,
+      "reviewsCount": 89,
+      "tags": ["anti-inflamatoria", "superalimentos peruanos", "quinoa", "maca", "recetas saludables"],
+      "createdAt": "2024-02-01T00:00:00Z",
+      "updatedAt": "2024-07-20T00:00:00Z"
+    },
+    {
+      "id": "3",
+      "name": "Plan de Alimentación para Diabéticos - Raquel Navarro",
+      "description": "Plan nutricional especializado para diabéticos, desarrollado por Raquel Navarro con ingredientes peruanos de bajo índice glucémico. Incluye monitoreo de glucosa y recetas adaptadas a la gastronomía peruana.",
+      "shortDescription": "Plan especializado para diabéticos con ingredientes peruanos",
+      "price": 179.90,
+      "originalPrice": 229.90,
+      "category": {
+        "id": "programas",
+        "name": "Programas Nutricionales",
+        "slug": "programas",
+        "description": "Programas especializados diseñados por Raquel Navarro",
+        "image": "/images/categories/programas.jpg"
+      },
+      "subcategory": "Diabetes",
+      "images": [
+        "/images/products/diabetes-plan-main.jpg",
+        "/images/products/diabetes-foods.jpg",
+        "/images/products/diabetes-monitoring.jpg"
+      ],
+      "features": [
+        "Plan de 30 días con seguimiento médico",
+        "Alimentos peruanos de bajo IG",
+        "Recetas adaptadas sin azúcar",
+        "Control de porciones personalizado",
+        "Monitoreo de glucosa guiado",
+        "Consultas semanales con Raquel Navarro"
+      ],
+      "inStock": true,
+      "stockQuantity": 25,
+      "rating": 4.9,
+      "reviewsCount": 156,
+      "tags": ["diabetes", "bajo índice glucémico", "control glucosa", "seguimiento médico"],
+      "createdAt": "2024-03-01T00:00:00Z",
+      "updatedAt": "2024-08-02T00:00:00Z"
+    },
+    {
+      "id": "4",
+      "name": "Suplemento Natural de Camu Camu - Vitamina C",
+      "description": "Camu Camu peruano en cápsulas, el fruto con mayor concentración de vitamina C del mundo. Producto 100% natural de la Amazonía peruana, procesado sin químicos y certificado orgánico.",
+      "shortDescription": "Vitamina C natural del Camu Camu amazónico peruano",
+      "price": 89.90,
+      "originalPrice": 119.90,
+      "category": {
+        "id": "suplementos",
+        "name": "Suplementos Naturales",
+        "slug": "suplementos",
+        "description": "Suplementos de origen peruano",
+        "image": "/images/categories/suplementos.jpg"
+      },
+      "subcategory": "Vitaminas",
+      "images": [
+        "/images/products/camu-camu-main.jpg",
+        "/images/products/camu-camu-fruit.jpg",
+        "/images/products/camu-camu-capsules.jpg"
+      ],
+      "features": [
+        "60 cápsulas de 500mg cada una",
+        "3000mg de vitamina C por 100g",
+        "Certificado orgánico SENASA",
+        "Sin aditivos químicos",
+        "Procesado en frío",
+        "Origen: Loreto, Perú"
+      ],
+      "nutritionalInfo": {
+        "vitamina_c": 3000,
+        "servingSize": "2 cápsulas",
+        "servingsPerContainer": 30
+      },
+      "inStock": true,
+      "stockQuantity": 150,
+      "rating": 4.7,
+      "reviewsCount": 203,
+      "tags": ["camu camu", "vitamina C", "amazonia peruana", "orgánico", "inmunidad"],
+      "createdAt": "2024-01-20T00:00:00Z",
+      "updatedAt": "2024-07-30T00:00:00Z"
+    },
+    {
+      "id": "5",
+      "name": "Maca Negra Premium - Energía y Vitalidad",
+      "description": "Maca negra de Junín, considerada la más potente de todas las variedades. Gelatinizada para mejor absorción, ideal para aumentar energía, resistencia y equilibrio hormonal natural.",
+      "shortDescription": "Maca negra premium de Junín para energía y vitalidad",
+      "price": 79.90,
+      "originalPrice": 99.90,
+      "category": {
+        "id": "suplementos",
+        "name": "Suplementos Naturales",
+        "slug": "suplementos",
+        "description": "Suplementos de origen peruano",
+        "image": "/images/categories/suplementos.jpg"
+      },
+      "subcategory": "Adaptógenos",
+      "images": [
+        "/images/products/maca-negra-main.jpg",
+        "/images/products/maca-field.jpg",
+        "/images/products/maca-powder.jpg"
+      ],
+      "features": [
+        "Maca negra 100% pura",
+        "Gelatinizada para mejor absorción",
+        "Cultivada a 4000m de altura",
+        "500g de polvo premium",
+        "Sin aditivos ni preservantes",
+        "Certificación orgánica"
+      ],
+      "nutritionalInfo": {
+        "protein": 14,
+        "carbs": 60,
+        "fiber": 8,
+        "iron": 16.6,
+        "calcium": 150,
+        "servingSize": "1 cucharada (10g)",
+        "servingsPerContainer": 50
+      },
+      "inStock": true,
+      "stockQuantity": 75,
+      "rating": 4.8,
+      "reviewsCount": 167,
+      "tags": ["maca negra", "energía", "vitalidad", "Junín", "adaptógeno", "gelatinizada"],
+      "createdAt": "2024-02-15T00:00:00Z",
+      "updatedAt": "2024-08-01T00:00:00Z"
+    },
+    {
+      "id": "6",
+      "name": "Recetario Saludable Peruano - 100 Recetas",
+      "description": "Colección exclusiva de 100 recetas saludables peruanas, adaptadas por Raquel Navarro. Incluye versiones nutritivas de platos tradicionales, postres sin azúcar y bebidas naturales.",
+      "shortDescription": "100 recetas peruanas saludables adaptadas por Raquel Navarro",
+      "price": 45.90,
+      "originalPrice": 65.90,
+      "category": {
+        "id": "guias",
+        "name": "Guías Alimentarias",
+        "slug": "guias",
+        "description": "Guías especializadas en nutrición peruana",
+        "image": "/images/categories/guias.jpg"
+      },
+      "subcategory": "Recetarios",
+      "images": [
+        "/images/products/recetario-main.jpg",
+        "/images/products/recetario-sample.jpg",
+        "/images/products/recetario-dishes.jpg"
+      ],
+      "features": [
+        "100 recetas peruanas saludables",
+        "Platos tradicionales adaptados",
+        "Información nutricional por receta",
+        "Tiempo de preparación detallado",
+        "Lista de ingredientes locales",
+        "Técnicas de cocción saludable"
+      ],
+      "inStock": true,
+      "stockQuantity": 300,
+      "rating": 4.6,
+      "reviewsCount": 94,
+      "tags": ["recetas peruanas", "cocina saludable", "platos tradicionales", "sin azúcar"],
+      "createdAt": "2024-04-01T00:00:00Z",
+      "updatedAt": "2024-07-25T00:00:00Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "programas",
+      "name": "Programas Nutricionales",
+      "slug": "programas",
+      "description": "Programas integrales diseñados por Raquel Navarro para transformar tu alimentación",
+      "image": "/images/categories/programas.jpg"
+    },
+    {
+      "id": "guias",
+      "name": "Guías Alimentarias",
+      "slug": "guias", 
+      "description": "Guías especializadas con ingredientes y recetas peruanas",
+      "image": "/images/categories/guias.jpg"
+    },
+    {
+      "id": "suplementos",
+      "name": "Suplementos Naturales",
+      "slug": "suplementos",
+      "description": "Suplementos naturales de origen peruano certificados",
+      "image": "/images/categories/suplementos.jpg"
+    }
+  ]
+}

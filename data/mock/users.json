@@ -1,0 +1,108 @@
+{
+  "users": [
+    {
+      "id": "raquel-navarro-001",
+      "email": "raquel@nutmis.pe",
+      "name": "Raquel Navarro",
+      "phone": "+51 987 654 321",
+      "avatar": "/images/team/raquel-navarro.jpg",
+      "role": "super_admin",
+      "specialties": [
+        "Nutrición Clínica",
+        "Alimentación Deportiva",
+        "Nutrición Familiar", 
+        "Superalimentos Peruanos",
+        "Trastornos Metabólicos"
+      ],
+      "credentials": [
+        "Licenciada en Nutrición - Universidad Nacional Mayor de San Marcos",
+        "Máster en Nutrición Deportiva - Universidad de Barcelona",
+        "Certificación en Coaching Nutricional",
+        "Especialización en Superalimentos Andinos"
+      ],
+      "experience": "8 años",
+      "clientsHelped": 1200,
+      "certifications": [
+        "Colegio de Nutricionistas del Perú CNP-1234",
+        "Certificación Internacional en Coaching Nutricional",
+        "Especialista en Medicina Funcional"
+      ],
+      "languages": ["Español", "Inglés", "Quechua básico"],
+      "bio": "Raquel Navarro es una nutricionista peruana apasionada por los superalimentos andinos y amazónicos. Con más de 8 años de experiencia, se especializa en crear planes nutricionales que aprovechan la riqueza alimentaria del Perú para mejorar la salud y el bienestar de sus pacientes.",
+      "mission": "Mi misión es ayudar a los peruanos a redescubrir el valor nutricional de nuestros alimentos ancestrales, creando planes alimentarios que no solo mejoren la salud, sino que también celebren nuestra rica tradición culinaria.",
+      "approach": "Creo firmemente en la nutrición personalizada que respeta los gustos, cultura y disponibilidad de ingredientes de cada persona. Utilizo superalimentos peruanos como la quinoa, maca, camu camu y otros tesoros de nuestra biodiversidad para crear planes únicos y efectivos.",
+      "socialMedia": {
+        "instagram": "@raquelnavarro_nutricionista",
+        "facebook": "RaquelNavarroNutricionista",
+        "linkedin": "raquelnavarronutricion",
+        "youtube": "RaquelNavarroNutri"
+      },
+      "createdAt": "2023-01-01T00:00:00Z",
+      "updatedAt": "2024-08-01T00:00:00Z"
+    },
+    {
+      "id": "admin-001",
+      "email": "admin@nutmis.pe",
+      "name": "Administrador Sistema",
+      "role": "admin",
+      "createdAt": "2023-01-01T00:00:00Z",
+      "updatedAt": "2024-08-01T00:00:00Z"
+    },
+    {
+      "id": "client-demo-001",
+      "email": "cliente@ejemplo.com",
+      "name": "Cliente Ejemplo",
+      "phone": "+51 999 888 777",
+      "role": "client",
+      "createdAt": "2024-01-15T00:00:00Z",
+      "updatedAt": "2024-07-30T00:00:00Z"
+    }
+  ],
+  "businessInfo": {
+    "name": "Nutmis - Raquel Navarro Nutricionista",
+    "tagline": "Nutrición Peruana para un Vida Saludable",
+    "description": "Servicios de nutrición especializados con enfoque en superalimentos peruanos y alimentación consciente. Liderado por la Lic. Raquel Navarro, comprometida con mejorar la salud de los peruanos a través de nuestra rica tradición alimentaria.",
+    "mission": "Transformar la salud de los peruanos a través de planes nutricionales personalizados que celebran y aprovechan la riqueza de nuestros superalimentos ancestrales.",
+    "vision": "Ser la principal referencia en nutrición peruana, reconocida por integrar la sabiduría ancestral con la ciencia moderna para crear soluciones nutricionales efectivas y culturalmente relevantes.",
+    "values": [
+      "Tradición alimentaria peruana",
+      "Ciencia nutricional basada en evidencia",
+      "Atención personalizada y empática",
+      "Sostenibilidad y productos locales",
+      "Educación nutricional integral"
+    ],
+    "contact": {
+      "phone": "+51 987 654 321",
+      "whatsapp": "+51 987 654 321",
+      "email": "hola@nutmis.pe",
+      "address": "Av. El Sol 123, San Isidro, Lima 15046, Perú",
+      "hours": {
+        "monday": "9:00 AM - 7:00 PM",
+        "tuesday": "9:00 AM - 7:00 PM", 
+        "wednesday": "9:00 AM - 7:00 PM",
+        "thursday": "9:00 AM - 7:00 PM",
+        "friday": "9:00 AM - 6:00 PM",
+        "saturday": "9:00 AM - 2:00 PM",
+        "sunday": "Cerrado"
+      }
+    },
+    "location": {
+      "country": "Perú",
+      "city": "Lima",
+      "district": "San Isidro",
+      "coordinates": {
+        "lat": -12.0964,
+        "lng": -77.0428
+      }
+    },
+    "founded": "2016",
+    "team": 1,
+    "specialties": [
+      "Nutrición con superalimentos peruanos",
+      "Planes personalizados culturalmente relevantes",
+      "Nutrición deportiva con ingredientes locales",
+      "Programas familiares de alimentación saludable",
+      "Educación nutricional comunitaria"
+    ]
+  }
+}

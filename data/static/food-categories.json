@@ -1,0 +1,199 @@
+{
+  "foodCategories": [
+    {
+      "id": "superalimentos-andinos",
+      "name": "Superalimentos Andinos",
+      "description": "Alimentos ancestrales de los Andes peruanos con alto valor nutricional",
+      "image": "/images/food-categories/superalimentos-andinos.jpg",
+      "foods": [
+        {
+          "name": "Quinoa",
+          "scientificName": "Chenopodium quinoa",
+          "origin": "Altiplano peruano-boliviano",
+          "benefits": ["Proteína completa", "Rico en fibra", "Sin gluten", "Minerales esenciales"],
+          "nutritionalHighlights": "Contiene los 9 aminoácidos esenciales"
+        },
+        {
+          "name": "Kiwicha (Amaranto)",
+          "scientificName": "Amaranthus caudatus",
+          "origin": "Andes peruanos",
+          "benefits": ["Alto en proteína", "Rico en calcio", "Antioxidantes", "Energía sostenida"],
+          "nutritionalHighlights": "15% más proteína que el trigo"
+        },
+        {
+          "name": "Maca",
+          "scientificName": "Lepidium meyenii",
+          "origin": "Junín, Pasco",
+          "benefits": ["Adaptógeno natural", "Equilibrio hormonal", "Energía", "Resistencia"],
+          "nutritionalHighlights": "Rica en glucosinolatos únicos"
+        },
+        {
+          "name": "Cañihua",
+          "scientificName": "Chenopodium pallidicaule",
+          "origin": "Altiplano de Puno",
+          "benefits": ["Alto en proteína", "Bajo índice glucémico", "Rico en fibra", "Minerales"],
+          "nutritionalHighlights": "Proteína de alta calidad biológica"
+        }
+      ]
+    },
+    {
+      "id": "frutos-amazonicos",
+      "name": "Frutos Amazónicos",
+      "description": "Frutas de la selva peruana ricas en antioxidantes y vitaminas",
+      "image": "/images/food-categories/frutos-amazonicos.jpg",
+      "foods": [
+        {
+          "name": "Camu Camu",
+          "scientificName": "Myrciaria dubia",
+          "origin": "Amazonía peruana",
+          "benefits": ["Vitamina C extrema", "Antioxidantes", "Inmunidad", "Anti-inflamatorio"],
+          "nutritionalHighlights": "50 veces más vitamina C que la naranja"
+        },
+        {
+          "name": "Aguaje",
+          "scientificName": "Mauritia flexuosa",
+          "origin": "Selva peruana",
+          "benefits": ["Vitamina A", "Fitoesteroles", "Antioxidantes", "Salud hormonal"],
+          "nutritionalHighlights": "Rica en betacaroteno y vitamina E"
+        },
+        {
+          "name": "Sacha Inchi",
+          "scientificName": "Plukenetia volubilis",
+          "origin": "Amazonía peruana",
+          "benefits": ["Omega 3 vegetal", "Proteína completa", "Vitamina E", "Antioxidantes"],
+          "nutritionalHighlights": "60% de omega 3, 25% de proteína"
+        },
+        {
+          "name": "Lucuma",
+          "scientificName": "Pouteria lucuma",
+          "origin": "Costa y sierra peruana",
+          "benefits": ["Hierro natural", "Betacaroteno", "Fibra", "Energía natural"],
+          "nutritionalHighlights": "Fuente natural de hierro y zinc"
+        }
+      ]
+    },
+    {
+      "id": "tuberculos-raices",
+      "name": "Tubérculos y Raíces",
+      "description": "Tubérculos nativos peruanos, base de la alimentación andina",
+      "image": "/images/food-categories/tuberculos-raices.jpg",
+      "foods": [
+        {
+          "name": "Papa Nativa",
+          "scientificName": "Solanum tuberosum",
+          "origin": "Andes peruanos",
+          "benefits": ["Carbohidratos complejos", "Potasio", "Vitamina C", "Fibra"],
+          "nutritionalHighlights": "Más de 3000 variedades en Perú"
+        },
+        {
+          "name": "Camote",
+          "scientificName": "Ipomoea batatas",
+          "origin": "Perú",
+          "benefits": ["Betacaroteno", "Fibra", "Potasio", "Antioxidantes"],
+          "nutritionalHighlights": "Alto contenido de vitamina A"
+        },
+        {
+          "name": "Yacón",
+          "scientificName": "Smallanthus sonchifolius",
+          "origin": "Andes peruanos",
+          "benefits": ["Prebiótico natural", "Bajo índice glucémico", "Fibra", "Minerales"],
+          "nutritionalHighlights": "Rico en fructooligosacáridos (prebióticos)"
+        },
+        {
+          "name": "Oca",
+          "scientificName": "Oxalis tuberosa",
+          "origin": "Andes peruanos",
+          "benefits": ["Vitamina C", "Hierro", "Carbohidratos", "Antioxidantes"],
+          "nutritionalHighlights": "Segundo tubérculo más importante después de la papa"
+        }
+      ]
+    },
+    {
+      "id": "legumbres-granos",
+      "name": "Legumbres y Granos",
+      "description": "Legumbres nativas ricas en proteína vegetal y fibra",
+      "image": "/images/food-categories/legumbres-granos.jpg",
+      "foods": [
+        {
+          "name": "Tarwi (Chocho)",
+          "scientificName": "Lupinus mutabilis",
+          "origin": "Andes peruanos",
+          "benefits": ["Proteína vegetal", "Fibra", "Calcio", "Hierro"],
+          "nutritionalHighlights": "45% de proteína, la más alta de las legumbres"
+        },
+        {
+          "name": "Frijol Castilla",
+          "scientificName": "Vigna unguiculata",
+          "origin": "Costa peruana",
+          "benefits": ["Proteína", "Hierro", "Folato", "Fibra"],
+          "nutritionalHighlights": "Excelente fuente de hierro vegetal"
+        },
+        {
+          "name": "Pallares",
+          "scientificName": "Phaseolus lunatus",
+          "origin": "Costa norte peruana",
+          "benefits": ["Proteína", "Fibra", "Potasio", "Magnesio"],
+          "nutritionalHighlights": "Rico en aminoácidos esenciales"
+        }
+      ]
+    },
+    {
+      "id": "pescados-mariscos",
+      "name": "Pescados y Mariscos",
+      "description": "Recursos marinos peruanos ricos en omega 3 y proteínas",
+      "image": "/images/food-categories/pescados-mariscos.jpg",
+      "foods": [
+        {
+          "name": "Anchoveta",
+          "scientificName": "Engraulis ringens",
+          "origin": "Mar peruano",
+          "benefits": ["Omega 3", "Proteína completa", "Calcio", "Vitamina D"],
+          "nutritionalHighlights": "Una de las mejores fuentes de omega 3"
+        },
+        {
+          "name": "Caballa",
+          "scientificName": "Scomber japonicus peruanus",
+          "origin": "Costa peruana",
+          "benefits": ["Omega 3", "Proteína", "Vitamina B12", "Selenio"],
+          "nutritionalHighlights": "Excelente relación calidad-precio y nutrición"
+        },
+        {
+          "name": "Bonito",
+          "scientificName": "Sarda chiliensis",
+          "origin": "Mar peruano",
+          "benefits": ["Proteína magra", "Omega 3", "Hierro", "Vitaminas B"],
+          "nutritionalHighlights": "Bajo en grasa, alto en proteína de calidad"
+        }
+      ]
+    },
+    {
+      "id": "hierbas-especias",
+      "name": "Hierbas y Especias",
+      "description": "Hierbas medicinales y especias peruanas con propiedades terapéuticas",
+      "image": "/images/food-categories/hierbas-especias.jpg",
+      "foods": [
+        {
+          "name": "Muña",
+          "scientificName": "Minthostachys mollis",
+          "origin": "Andes peruanos",
+          "benefits": ["Digestivo", "Antimicrobiano", "Antioxidante", "Respiratorio"],
+          "nutritionalHighlights": "Rica en compuestos antimicrobianos naturales"
+        },
+        {
+          "name": "Hercampuri",
+          "scientificName": "Gentianella alborosea",
+          "origin": "Andes peruanos",
+          "benefits": ["Hepático", "Diurético", "Digestivo", "Depurativo"],
+          "nutritionalHighlights": "Tradicionalmente usado para la salud hepática"
+        },
+        {
+          "name": "Uña de Gato",
+          "scientificName": "Uncaria tomentosa",
+          "origin": "Amazonía peruana",
+          "benefits": ["Inmunidad", "Anti-inflamatorio", "Antioxidante", "Adaptógeno"],
+          "nutritionalHighlights": "Rica en alcaloides oxindólicos"
+        }
+      ]
+    }
+  ]
+}

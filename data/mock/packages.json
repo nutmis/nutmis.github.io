@@ -1,0 +1,305 @@
+{
+  "packages": [
+    {
+      "id": "1",
+      "name": "Paquete Transformación Total - Raquel Navarro",
+      "description": "El paquete más completo diseñado por Raquel Navarro para una transformación nutricional integral. Combina consultas personalizadas, programas especializados y productos naturales peruanos para resultados óptimos.",
+      "shortDescription": "Transformación nutricional completa con seguimiento de 6 meses",
+      "price": 899.90,
+      "originalPrice": 1299.90,
+      "duration": 180,
+      "services": [
+        {
+          "serviceId": "1",
+          "serviceName": "Consulta Nutricional Personalizada - Raquel Navarro",
+          "quantity": 3,
+          "included": true
+        },
+        {
+          "serviceId": "2",
+          "serviceName": "Programa Intensivo Pérdida de Peso Saludable",
+          "quantity": 1,
+          "included": true
+        },
+        {
+          "serviceId": "6",
+          "serviceName": "Consulta Express Online - 30 minutos",
+          "quantity": 6,
+          "included": true
+        }
+      ],
+      "products": [
+        {
+          "productId": "1",
+          "productName": "Programa Detox 21 Días - Raquel Navarro",
+          "quantity": 1,
+          "included": true
+        },
+        {
+          "productId": "4",
+          "productName": "Suplemento Natural de Camu Camu - Vitamina C",
+          "quantity": 2,
+          "included": true
+        },
+        {
+          "productId": "5",
+          "productName": "Maca Negra Premium - Energía y Vitalidad",
+          "quantity": 1,
+          "included": true
+        }
+      ],
+      "features": [
+        "6 meses de acompañamiento completo",
+        "Plan nutricional personalizado",
+        "Suplementos naturales peruanos incluidos",
+        "Seguimiento diario por WhatsApp",
+        "Acceso a comunidad VIP",
+        "Garantía de resultados o reembolso",
+        "Kit de medición corporal",
+        "Recetario digital premium",
+        "Certificado de transformación"
+      ],
+      "image": "/images/packages/transformacion-total.jpg",
+      "isPopular": true,
+      "discount": 31,
+      "rating": 4.9,
+      "reviewsCount": 78,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-08-01T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "name": "Paquete Familia Saludable Peruana",
+      "description": "Paquete diseñado para familias peruanas que buscan adoptar un estilo de vida saludable juntos. Incluye asesoría familiar, talleres educativos y productos naturales para toda la familia.",
+      "shortDescription": "Programa familiar completo para adoptar hábitos saludables peruanos",
+      "price": 649.90,
+      "originalPrice": 849.90,
+      "duration": 90,
+      "services": [
+        {
+          "serviceId": "5",
+          "serviceName": "Asesoría Nutricional Familiar",
+          "quantity": 2,
+          "included": true
+        },
+        {
+          "serviceId": "4",
+          "serviceName": "Taller Grupal: Alimentación Consciente Peruana",
+          "quantity": 1,
+          "included": true
+        }
+      ],
+      "products": [
+        {
+          "productId": "2",
+          "productName": "Guía Alimentaria Anti-Inflamatoria Peruana",
+          "quantity": 1,
+          "included": true
+        },
+        {
+          "productId": "6",
+          "productName": "Recetario Saludable Peruano - 100 Recetas",
+          "quantity": 2,
+          "included": true
+        },
+        {
+          "productId": "4",
+          "productName": "Suplemento Natural de Camu Camu - Vitamina C",
+          "quantity": 1,
+          "included": true
+        }
+      ],
+      "features": [
+        "Programa familiar de 3 meses",
+        "Planes nutricionales para todos",
+        "Material educativo para niños",
+        "Recetas familiares peruanas",
+        "Seguimiento grupal familiar",
+        "Descuentos en consultas futuras",
+        "Acceso a grupo familiar privado",
+        "Kit de productos naturales"
+      ],
+      "image": "/images/packages/familia-saludable.jpg",
+      "isPopular": false,
+      "discount": 24,
+      "rating": 4.8,
+      "reviewsCount": 56,
+      "createdAt": "2024-02-01T00:00:00Z",
+      "updatedAt": "2024-07-25T00:00:00Z"
+    },
+    {
+      "id": "3",
+      "name": "Paquete Deportista Elite Peruano",
+      "description": "Paquete especializado para deportistas peruanos de alto rendimiento. Combina nutrición deportiva avanzada con suplementos naturales peruanos para maximizar el rendimiento atlético.",
+      "shortDescription": "Nutrición deportiva de elite con superalimentos peruanos",
+      "price": 749.90,
+      "originalPrice": 999.90,
+      "duration": 120,
+      "services": [
+        {
+          "serviceId": "3",
+          "serviceName": "Consultoría Nutricional para Deportistas",
+          "quantity": 3,
+          "included": true
+        },
+        {
+          "serviceId": "6",
+          "serviceName": "Consulta Express Online - 30 minutos",
+          "quantity": 8,
+          "included": true
+        }
+      ],
+      "products": [
+        {
+          "productId": "5",
+          "productName": "Maca Negra Premium - Energía y Vitalidad",
+          "quantity": 3,
+          "included": true
+        },
+        {
+          "productId": "4",
+          "productName": "Suplemento Natural de Camu Camu - Vitamina C",
+          "quantity": 2,
+          "included": true
+        },
+        {
+          "productId": "2",
+          "productName": "Guía Alimentaria Anti-Inflamatoria Peruana",
+          "quantity": 1,
+          "included": true
+        }
+      ],
+      "features": [
+        "4 meses de nutrición deportiva especializada",
+        "Suplementación con superalimentos peruanos",
+        "Planes pre/post entrenamiento",
+        "Seguimiento de indicadores de rendimiento",
+        "Acceso a grupo elite de deportistas",
+        "Asesoría en competencias",
+        "Protocolos de hidratación",
+        "Análisis de composición corporal"
+      ],
+      "image": "/images/packages/deportista-elite.jpg",
+      "isPopular": false,
+      "discount": 25,
+      "rating": 4.9,
+      "reviewsCount": 34,
+      "createdAt": "2024-03-01T00:00:00Z",
+      "updatedAt": "2024-07-30T00:00:00Z"
+    },
+    {
+      "id": "4",
+      "name": "Paquete Detox Intensivo Peruano",
+      "description": "Programa de desintoxicación intensivo utilizando los mejores productos naturales del Perú. Ideal para limpiar el organismo y comenzar un nuevo estilo de vida saludable.",
+      "shortDescription": "Detox intensivo de 30 días con productos amazónicos peruanos",
+      "price": 399.90,
+      "originalPrice": 549.90,
+      "duration": 30,
+      "services": [
+        {
+          "serviceId": "1",
+          "serviceName": "Consulta Nutricional Personalizada - Raquel Navarro",
+          "quantity": 1,
+          "included": true
+        },
+        {
+          "serviceId": "6",
+          "serviceName": "Consulta Express Online - 30 minutos",
+          "quantity": 4,
+          "included": true
+        }
+      ],
+      "products": [
+        {
+          "productId": "1",
+          "productName": "Programa Detox 21 Días - Raquel Navarro",
+          "quantity": 1,
+          "included": true
+        },
+        {
+          "productId": "4",
+          "productName": "Suplemento Natural de Camu Camu - Vitamina C",
+          "quantity": 1,
+          "included": true
+        },
+        {
+          "productId": "2",
+          "productName": "Guía Alimentaria Anti-Inflamatoria Peruana",
+          "quantity": 1,
+          "included": true
+        }
+      ],
+      "features": [
+        "Programa detox de 30 días",
+        "Productos naturales amazónicos",
+        "Seguimiento semanal personalizado",
+        "Plan alimentario detox completo",
+        "Recetas detox peruanas",
+        "Guía de alimentos desintoxicantes",
+        "Soporte diario por WhatsApp",
+        "Kit de inicio detox"
+      ],
+      "image": "/images/packages/detox-intensivo.jpg",
+      "isPopular": true,
+      "discount": 27,
+      "rating": 4.7,
+      "reviewsCount": 92,
+      "createdAt": "2024-04-01T00:00:00Z",
+      "updatedAt": "2024-08-02T00:00:00Z"
+    },
+    {
+      "id": "5",
+      "name": "Paquete Estudiante - Nutrición para Jóvenes",
+      "description": "Paquete especial para estudiantes peruanos que buscan mejorar su alimentación con un presupuesto accesible. Incluye lo esencial para comenzar un estilo de vida saludable.",
+      "shortDescription": "Paquete accesible para estudiantes con lo esencial en nutrición",
+      "price": 299.90,
+      "originalPrice": 399.90,
+      "duration": 60,
+      "services": [
+        {
+          "serviceId": "6",
+          "serviceName": "Consulta Express Online - 30 minutos",
+          "quantity": 3,
+          "included": true
+        },
+        {
+          "serviceId": "4",
+          "serviceName": "Taller Grupal: Alimentación Consciente Peruana",
+          "quantity": 1,
+          "included": true
+        }
+      ],
+      "products": [
+        {
+          "productId": "6",
+          "productName": "Recetario Saludable Peruano - 100 Recetas",
+          "quantity": 1,
+          "included": true
+        },
+        {
+          "productId": "2",
+          "productName": "Guía Alimentaria Anti-Inflamatoria Peruana",
+          "quantity": 1,
+          "included": true
+        }
+      ],
+      "features": [
+        "Programa de 2 meses",
+        "Presupuesto estudiantil accesible",
+        "Recetas económicas y nutritivas",
+        "Guías de compra inteligente",
+        "Acceso a grupo de estudiantes",
+        "Tips de alimentación universitaria",
+        "Descuentos en servicios futuros",
+        "Material educativo digital"
+      ],
+      "image": "/images/packages/estudiante.jpg",
+      "isPopular": false,
+      "discount": 25,
+      "rating": 4.6,
+      "reviewsCount": 123,
+      "createdAt": "2024-05-01T00:00:00Z",
+      "updatedAt": "2024-07-28T00:00:00Z"
+    }
+  ]
+}

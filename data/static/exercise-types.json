@@ -1,0 +1,277 @@
+{
+  "exerciseTypes": [
+    {
+      "id": "cardio-bajo-impacto",
+      "name": "Cardio de Bajo Impacto",
+      "description": "Ejercicios cardiovasculares suaves, ideales para principiantes y personas con sobrepeso",
+      "image": "/images/exercise-types/cardio-bajo-impacto.jpg",
+      "duration": "20-45 minutos",
+      "frequency": "3-5 veces por semana",
+      "intensity": "Moderada (60-70% FCM)",
+      "exercises": [
+        {
+          "name": "Caminata rápida",
+          "description": "Caminar a paso acelerado en terreno plano o con ligera inclinación",
+          "duration": "30-45 minutos",
+          "calories_per_hour": 300,
+          "equipment": "Zapatillas cómodas"
+        },
+        {
+          "name": "Natación",
+          "description": "Ejercicio completo que trabaja todo el cuerpo sin impacto articular",
+          "duration": "20-40 minutos",
+          "calories_per_hour": 400,
+          "equipment": "Piscina, traje de baño"
+        },
+        {
+          "name": "Bicicleta estática",
+          "description": "Pedaleo controlado con resistencia ajustable",
+          "duration": "20-45 minutos",
+          "calories_per_hour": 350,
+          "equipment": "Bicicleta estática o bicicleta común"
+        },
+        {
+          "name": "Aqua aeróbicos",
+          "description": "Ejercicios aeróbicos en el agua, excelente para articulaciones",
+          "duration": "30-45 minutos",
+          "calories_per_hour": 320,
+          "equipment": "Piscina"
+        }
+      ],
+      "nutritionalTiming": {
+        "pre_ejercicio": "Fruta pequeña 30 min antes",
+        "durante": "Hidratación constante",
+        "post_ejercicio": "Proteína + carbohidrato en 30 min"
+      },
+      "benefits": [
+        "Mejora la salud cardiovascular",
+        "Quema calorías de forma sostenible",
+        "Bajo riesgo de lesiones",
+        "Mejora el estado de ánimo",
+        "Fortalece el sistema inmunológico"
+      ]
+    },
+    {
+      "id": "entrenamiento-fuerza",
+      "name": "Entrenamiento de Fuerza",
+      "description": "Ejercicios con pesas o peso corporal para desarrollar masa muscular y fuerza",
+      "image": "/images/exercise-types/entrenamiento-fuerza.jpg",
+      "duration": "30-60 minutos",
+      "frequency": "2-4 veces por semana",
+      "intensity": "Moderada a alta",
+      "exercises": [
+        {
+          "name": "Sentadillas",
+          "description": "Ejercicio fundamental para piernas y glúteos",
+          "repetitions": "3 series de 8-15 repeticiones",
+          "target_muscles": ["Cuádriceps", "Glúteos", "Core"],
+          "equipment": "Peso corporal o mancuernas"
+        },
+        {
+          "name": "Flexiones de pecho",
+          "description": "Ejercicio para fortalecer brazos, pecho y core",
+          "repetitions": "3 series de 5-15 repeticiones",
+          "target_muscles": ["Pectorales", "Tríceps", "Deltoides", "Core"],
+          "equipment": "Peso corporal"
+        },
+        {
+          "name": "Plancha",
+          "description": "Ejercicio isométrico para fortalecer el core",
+          "duration": "3 series de 20-60 segundos",
+          "target_muscles": ["Core", "Hombros", "Espalda"],
+          "equipment": "Peso corporal"
+        },
+        {
+          "name": "Peso muerto",
+          "description": "Ejercicio completo para toda la cadena posterior",
+          "repetitions": "3 series de 6-10 repeticiones",
+          "target_muscles": ["Espalda baja", "Glúteos", "Isquiotibiales"],
+          "equipment": "Mancuernas o barra"
+        }
+      ],
+      "nutritionalTiming": {
+        "pre_ejercicio": "Comida ligera 1-2 horas antes",
+        "durante": "Hidratación + aminoácidos si es sesión larga",
+        "post_ejercicio": "Proteína completa + carbohidratos en 30-60 min"
+      },
+      "benefits": [
+        "Aumenta la masa muscular",
+        "Mejora el metabolismo basal",
+        "Fortalece huesos y articulaciones",
+        "Mejora la postura corporal",
+        "Aumenta la fuerza funcional"
+      ]
+    },
+    {
+      "id": "yoga-flexibilidad",
+      "name": "Yoga y Flexibilidad",
+      "description": "Prácticas de yoga y estiramientos para mejorar flexibilidad y bienestar mental",
+      "image": "/images/exercise-types/yoga-flexibilidad.jpg",
+      "duration": "30-90 minutos",
+      "frequency": "2-7 veces por semana",
+      "intensity": "Baja a moderada",
+      "exercises": [
+        {
+          "name": "Saludo al Sol",
+          "description": "Secuencia completa que calienta todo el cuerpo",
+          "duration": "5-10 rondas",
+          "benefits": ["Flexibilidad", "Fuerza", "Coordinación"]
+        },
+        {
+          "name": "Postura del Guerrero",
+          "description": "Fortalece piernas y mejora equilibrio",
+          "duration": "30-60 segundos por lado",
+          "benefits": ["Fuerza", "Equilibrio", "Concentración"]
+        },
+        {
+          "name": "Postura del Niño",
+          "description": "Postura de descanso y estiramiento de espalda",
+          "duration": "1-3 minutos",
+          "benefits": ["Relajación", "Estiramiento espalda", "Calma mental"]
+        },
+        {
+          "name": "Torsión espinal",
+          "description": "Mejora la movilidad de la columna vertebral",
+          "duration": "30-60 segundos por lado",
+          "benefits": ["Flexibilidad espinal", "Digestión", "Desintoxicación"]
+        }
+      ],
+      "nutritionalTiming": {
+        "pre_ejercicio": "Estómago preferiblemente vacío o comida muy ligera",
+        "durante": "Hidratación mínima",
+        "post_ejercicio": "Hidratación + comida ligera después de 30 min"
+      },
+      "benefits": [
+        "Mejora la flexibilidad y movilidad",
+        "Reduce el estrés y la ansiedad",
+        "Mejora la postura corporal",
+        "Aumenta la conciencia corporal",
+        "Mejora la calidad del sueño"
+      ]
+    },
+    {
+      "id": "hiit",
+      "name": "HIIT (Entrenamiento por Intervalos)",
+      "description": "Entrenamientos cortos e intensos alternando períodos de alta y baja intensidad",
+      "image": "/images/exercise-types/hiit.jpg",
+      "duration": "15-30 minutos",
+      "frequency": "2-3 veces por semana",
+      "intensity": "Alta (80-95% FCM)",
+      "exercises": [
+        {
+          "name": "Burpees",
+          "description": "Ejercicio completo que combina fuerza y cardio",
+          "structure": "30 seg trabajo / 30 seg descanso",
+          "target": "Cuerpo completo"
+        },
+        {
+          "name": "Mountain Climbers",
+          "description": "Ejercicio cardiovascular intenso para core y piernas",
+          "structure": "20 seg trabajo / 40 seg descanso",
+          "target": "Core, piernas, cardio"
+        },
+        {
+          "name": "Jumping Jacks",
+          "description": "Saltos coordinados que elevan rápidamente la frecuencia cardíaca",
+          "structure": "45 seg trabajo / 15 seg descanso",
+          "target": "Cardio, coordinación"
+        },
+        {
+          "name": "Sprints en el lugar",
+          "description": "Carrera intensa estacionaria",
+          "structure": "15 seg trabajo / 45 seg descanso",
+          "target": "Cardio, piernas"
+        }
+      ],
+      "nutritionalTiming": {
+        "pre_ejercicio": "Carbohidrato rápido 15-30 min antes",
+        "durante": "Hidratación constante",
+        "post_ejercicio": "Proteína + carbohidrato inmediatamente después"
+      },
+      "benefits": [
+        "Quema muchas calorías en poco tiempo",
+        "Mejora la capacidad cardiovascular",
+        "Aumenta el metabolismo post-ejercicio",
+        "Mejora la resistencia anaeróbica",
+        "Eficiente en tiempo"
+      ]
+    },
+    {
+      "id": "actividades-recreativas",
+      "name": "Actividades Recreativas",
+      "description": "Actividades físicas divertidas que no se sienten como ejercicio tradicional",
+      "image": "/images/exercise-types/actividades-recreativas.jpg",
+      "duration": "Variable",
+      "frequency": "Diario idealmente",
+      "intensity": "Baja a moderada",
+      "activities": [
+        {
+          "name": "Baile",
+          "description": "Cualquier tipo de baile: salsa, marinera, danzas folclóricas",
+          "duration": "30-60 minutos",
+          "calories_per_hour": 300,
+          "benefits": ["Cardio", "Coordinación", "Diversión", "Social"]
+        },
+        {
+          "name": "Jardinería",
+          "description": "Cuidado de plantas y huerto casero",
+          "duration": "30-120 minutos",
+          "calories_per_hour": 250,
+          "benefits": ["Actividad física", "Conexión con naturaleza", "Alimentos frescos"]
+        },
+        {
+          "name": "Juegos deportivos",
+          "description": "Fútbol, vóleibol, básquet recreativo",
+          "duration": "45-90 minutos",
+          "calories_per_hour": 400,
+          "benefits": ["Cardio", "Coordinación", "Social", "Competencia saludable"]
+        },
+        {
+          "name": "Senderismo",
+          "description": "Caminatas en cerros o áreas naturales",
+          "duration": "1-4 horas",
+          "calories_per_hour": 350,
+          "benefits": ["Cardio", "Fuerza", "Naturaleza", "Vitamina D"]
+        }
+      ],
+      "nutritionalTiming": {
+        "pre_actividad": "Según duración e intensidad",
+        "durante": "Hidratación + snacks si es actividad larga",
+        "post_actividad": "Comida balanceada regular"
+      },
+      "benefits": [
+        "Aumenta la adherencia al ejercicio",
+        "Mejora el estado de ánimo",
+        "Fomenta la socialización",
+        "Reduce el estrés",
+        "Actividad física funcional"
+      ]
+    }
+  ],
+  "exerciseNutritionIntegration": {
+    "weightLoss": {
+      "recommendedExercises": ["cardio-bajo-impacto", "entrenamiento-fuerza", "yoga-flexibilidad"],
+      "frequency": "5-6 días por semana",
+      "nutritionalFocus": "Déficit calórico controlado + proteína adecuada",
+      "keySupplements": ["Proteína", "Multivitamínico", "Omega 3"]
+    },
+    "muscleGain": {
+      "recommendedExercises": ["entrenamiento-fuerza", "hiit", "yoga-flexibilidad"],
+      "frequency": "4-5 días por semana",
+      "nutritionalFocus": "Superávit calórico + alta proteína",
+      "keySupplements": ["Proteína", "Creatina", "BCAA"]
+    },
+    "generalHealth": {
+      "recommendedExercises": ["cardio-bajo-impacto", "entrenamiento-fuerza", "actividades-recreativas"],
+      "frequency": "4-5 días por semana",
+      "nutritionalFocus": "Dieta balanceada + hidratación",
+      "keySupplements": ["Multivitamínico", "Omega 3"]
+    },
+    "stressReduction": {
+      "recommendedExercises": ["yoga-flexibilidad", "actividades-recreativas", "cardio-bajo-impacto"],
+      "frequency": "3-4 días por semana",
+      "nutritionalFocus": "Alimentos anti-inflamatorios + magnesio",
+      "keySupplements": ["Magnesio", "Vitamina D", "Adaptógenos"]
+    }
+  }
+}
